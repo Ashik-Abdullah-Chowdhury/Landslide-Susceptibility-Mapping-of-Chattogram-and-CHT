@@ -1,0 +1,10 @@
+factor,slope,rainfall,lulc,geology,road,elevation,river,fault,aspect
+slope,1,2,3,3,4,4,5,6,7
+rainfall,1/2,1,2,2,3,3,4,5,6
+lulc,1/3,1/2,1,2,2,2,3,4,5
+geology,1/3,1/2,1/2,1,1,2,2,3,4
+road,1/4,1/3,1/2,1,1,1,2,3,4
+elevation,1/4,1/3,1/2,1/2,1,1,1,2,3
+river,1/5,1/4,1/3,1/2,1/2,1,1,2,3
+fault,1/6,1/5,1/4,1/3,1/3,1/2,1/2,1,2
+aspect,1/7,1/6,1/5,1/4,1/4,1/3,1/3,1/2,1
